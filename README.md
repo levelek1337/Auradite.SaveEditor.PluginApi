@@ -1,0 +1,1 @@
+# Auradite.SaveEditor.PluginApi
