@@ -1,0 +1,6 @@
+{
+  "name": "Python Example Plugin",
+  "command": "python",
+  "args": [ "plugin.py" ],
+  "blobFilter": ""
+}
